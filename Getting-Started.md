@@ -2,6 +2,6 @@
 
 ## Installation
 
-## Setting up your Config Files
+## Setting Up Your Config Files
 
 ## Creating and Editing Pages
