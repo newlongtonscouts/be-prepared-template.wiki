@@ -1,1 +1,1 @@
-![1st New Longton Scouts](https://newlongtonscouts.com/assets/img/logo_purple.jpg)
+<img src = "https://newlongtonscouts.com/assets/img/logo_purple.jpg" alt ="1st New Longton Scouts" width = "200"/>
