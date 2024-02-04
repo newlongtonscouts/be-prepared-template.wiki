@@ -1,0 +1,1 @@
+![1st New Longton Scouts](https://newlongtonscouts.com/assets/img/logo_purple.jpg)
